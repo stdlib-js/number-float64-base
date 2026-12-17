@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-06)
+## Unreleased (2026-12-17)
 
 <section class="features">
 
@@ -35,6 +35,8 @@ This release closes the following issue:
 
 <details>
 
+-   [`112fc33`](https://github.com/stdlib-js/stdlib/commit/112fc33db3438b8a858d0c08d35fbfb38c938d7a) - **refactor:** use `constants/float64/nan` in `number/float64/base/ulp-difference` [(#16786)](https://github.com/stdlib-js/stdlib/pull/16786) _(by Aditya Kumar)_
+-   [`c62ed72`](https://github.com/stdlib-js/stdlib/commit/c62ed729d0d2b0d68991fe599931b10896b7be63) - **docs:** clean-up [(#16728)](https://github.com/stdlib-js/stdlib/pull/16728) _(by Philipp Burckhardt)_
 -   [`7349dff`](https://github.com/stdlib-js/stdlib/commit/7349dffeddd90289879f06e70acc1be8544af75b) - **style:** add missing whitespace [(#16507)](https://github.com/stdlib-js/stdlib/pull/16507) _(by Philipp Burckhardt)_
 -   [`78ad2fa`](https://github.com/stdlib-js/stdlib/commit/78ad2fa5dbb12ce808dec93197d5343745ff91b8) - **docs:** normalize trailing newlines in REPL help texts [(#16420)](https://github.com/stdlib-js/stdlib/pull/16420) _(by Philipp Burckhardt)_
 -   [`0aaede3`](https://github.com/stdlib-js/stdlib/commit/0aaede3d8af08594d6d599750d6f31106687e826) - **chore:** rename files [(#15945)](https://github.com/stdlib-js/stdlib/pull/15945) _(by Philipp Burckhardt)_
@@ -62,8 +64,9 @@ This release closes the following issue:
 
 ### Contributors
 
-A total of 8 people contributed to this release. Thank you to the following contributors:
+A total of 9 people contributed to this release. Thank you to the following contributors:
 
+-   Aditya Kumar
 -   Athan Reines
 -   Karan Anand
 -   Lokesh Ranjan
